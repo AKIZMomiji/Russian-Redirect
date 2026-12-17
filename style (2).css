@@ -1,0 +1,146 @@
+:root {
+  color-scheme: dark;
+  font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif;
+  background: #111313;
+  color: #f3f1e9;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  min-width: 320px;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  place-items: center;
+  background:
+    radial-gradient(ellipse at 50% 45%, rgb(181 255 74 / 8%), transparent 36%),
+    #111313;
+}
+
+.roulette {
+  display: flex;
+  width: min(100% - 40px, 560px);
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.eyebrow,
+.hint {
+  color: #858b82;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+}
+
+.eyebrow {
+  margin: 0 0 20px;
+}
+
+h1 {
+  margin: 0;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: clamp(2.5rem, 11vw, 4.5rem);
+  font-weight: 500;
+  letter-spacing: -0.09em;
+  line-height: 1;
+}
+
+h1 span {
+  color: #b5ff4a;
+}
+
+.intro {
+  margin: 22px 0 42px;
+  color: #b5b9b1;
+  font-size: 0.95rem;
+}
+
+.spin-button {
+  display: flex;
+  width: 204px;
+  min-height: 204px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 1px solid #d5ff9b;
+  border-radius: 50%;
+  background: #b5ff4a;
+  box-shadow: 0 0 0 10px rgb(181 255 74 / 7%), 0 0 70px rgb(181 255 74 / 16%);
+  color: #171b13;
+  cursor: pointer;
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: 700;
+  transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.spin-button:hover:not(:disabled) {
+  transform: scale(1.04);
+  box-shadow: 0 0 0 14px rgb(181 255 74 / 8%), 0 0 90px rgb(181 255 74 / 24%);
+}
+
+.spin-button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.spin-button:focus-visible {
+  outline: 3px solid #f3f1e9;
+  outline-offset: 7px;
+}
+
+.spin-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.button-icon {
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.status {
+  min-height: 1.5em;
+  margin: 36px 0 4px;
+  color: #b5ff4a;
+  font-size: 0.85rem;
+}
+
+.status.is-error {
+  color: #ff9a85;
+}
+
+.hint {
+  margin: 10px 0 0;
+  font-family: inherit;
+  letter-spacing: 0;
+}
+
+code {
+  color: #d3e8b3;
+  font-family: "SFMono-Regular", Consolas, monospace;
+}
+
+@media (max-width: 420px) {
+  .spin-button {
+    width: 176px;
+    min-height: 176px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
