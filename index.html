@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111313">
+    <title>URL Roulette</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main class="roulette">
+      <p class="eyebrow">YOUR NEXT DESTINATION</p>
+      <h1>URL <span>ROULETTE</span></h1>
+      <p class="intro">ボタンを押して、次の行き先を決めよう。</p>
+
+      <button class="spin-button" id="spin-button" type="button" disabled>
+        <span class="button-icon" aria-hidden="true">↗</span>
+        <span>運命を決める</span>
+      </button>
+
+      <p class="status" id="status" role="status" aria-live="polite">URLを読み込み中...</p>
+      <p class="hint">行き先は <code>urls.txt</code> で変更できます</p>
+    </main>
+  </body>
+</html>
